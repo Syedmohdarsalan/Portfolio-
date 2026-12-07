@@ -429,3 +429,5 @@ img, video { height: auto; }
   .slide img { max-height: 54vh; }
   .cine-cap { font-size: 1rem; }
 }
+
+[hidden] { display: none !important; }
