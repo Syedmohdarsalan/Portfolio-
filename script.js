@@ -107,7 +107,7 @@
       ["award-cji-2", "Supreme Court of India · December 2023"]
     ]}
   };
-  const src = id => `assets/gallery/${id}.jpg`;
+  const src = id => `${id}.jpg`;
   $$(".stack").forEach(st => {
     const al = albums[st.dataset.album], deck = $(".deck", st);
     deck.innerHTML = al.photos.slice(0, 4).map(([id, cap]) => `<img src="${src(id)}" alt="${cap.replace(/"/g, "&quot;")}" loading="lazy">`).join("");
