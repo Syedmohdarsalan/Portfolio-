@@ -102,6 +102,10 @@
       ["imd-dobson", "Dobson spectrophotometer at IMD"],
       ["imd-mausam-bhawan", "Mausam Bhawan, India Meteorological Department"]
     ]},
+    imdcharts: { name: "IMD · forecast results", photos: [
+      ["imd-forecast", "December 2024: hybrid AnEn+LSTM tracks observed PM2.5 and PM10 far closer than SILAM and AnEn"],
+      ["imd-heatmap", "Absolute error by day and hour: SILAM vs AnEn vs hybrid AnEn+LSTM"]
+    ]},
     award: { name: "Meritorious Excellence Award", photos: [
       ["award-cji-1", "Receiving the Meritorious Excellence Award from Dr. D.Y. Chandrachud, Chief Justice of India"],
       ["award-cji-2", "Supreme Court of India · December 2023"]
@@ -113,6 +117,7 @@
     deck.innerHTML = al.photos.slice(0, 4).map(([id, cap]) => `<img src="${src(id)}" alt="${cap.replace(/"/g, "&quot;")}" loading="lazy">`).join("");
     st.addEventListener("click", () => openCine(st.dataset.album));
   });
+  document.querySelectorAll(".job-fig").forEach(b => b.addEventListener("click", () => openCine(b.dataset.album, +b.dataset.start || 0)));
   const cine = $("#cine"), stage = $("#cineStage"), cap = $("#cineCap"), prog = $("#cineProg");
   let cur = null, idx = 0, timer = null, lastFocus = null;
   const DUR = 5000;
@@ -132,13 +137,13 @@
     clearTimeout(timer);
     if (!reduce) timer = setTimeout(() => show(idx + 1), DUR);
   };
-  const openCine = key => {
+  const openCine = (key, start = 0) => {
     cur = albums[key]; lastFocus = document.activeElement;
     $("#cineAlbum").textContent = cur.name;
     prog.innerHTML = cur.photos.map(() => "<i></i>").join("");
     stage.innerHTML = ""; cine.hidden = false; document.body.classList.add("locked");
     requestAnimationFrame(() => cine.classList.add("show"));
-    show(0); $("#cineClose").focus();
+    show(start); $("#cineClose").focus();
   };
   const closeCine = () => {
     clearTimeout(timer); cine.classList.remove("show"); document.body.classList.remove("locked");
