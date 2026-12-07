@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syed Mohammed Arsalan | AI Research &amp; Engineering</title>
+  <meta name="description" content="Syed Mohammed Arsalan: data science student at Jamia Millia Islamia, ML research intern at IMD, LLM and drone workshop speaker." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Intro curtain -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro-name"><span>Syed</span> <span>Mohammed</span> <span>Arsalan</span></div>
+    <div class="intro-bar"><i></i></div>
+  </div>
+
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">arsalan<b>.</b></a>
+    <button class="menu" id="menu" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="links" id="links">
+      <a href="#stage">On stage</a>
+      <a href="#research">Research</a>
+      <a href="#moments">Moments</a>
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#honors">Honors</a>
+      <a href="#contact" class="pill">Let's talk</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg-word" aria-hidden="true">ARSALAN</div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="kicker reveal">Data Science · Agentic AI · Robotics</p>
+          <h1 class="reveal">Syed Mohammed<br /><span class="grad">Arsalan</span></h1>
+          <p class="lead reveal">I build forecasting engines, AI agents and drones, and I teach others how they work.</p>
+          <div class="cta reveal">
+            <a href="#stage" class="btn primary magnetic">Watch me on stage <span>▶</span></a>
+            <a href="#contact" class="btn ghost magnetic">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-visual" id="heroVisual">
+          <div class="orb orb-a"></div>
+          <div class="orb orb-b"></div>
+          <div class="ring"></div>
+          <img src="assets/profile.png" alt="Syed Mohammed Arsalan" class="portrait" id="portrait" />
+          <div class="chip c1 float"><b>IMD</b> ML research intern</div>
+          <div class="chip c2 float"><b>GDG JMI</b> LLM 101 speaker</div>
+          <div class="chip c3 float"><b>Best Trainer</b> drones &amp; AI</div>
+        </div>
+      </div>
+      <a href="#stage" class="scroll-cue" aria-label="Scroll"><span></span></a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>PyTorch</span><span>LangChain</span><span>LangGraph</span><span>RAG</span><span>pgvector</span><span>CatBoost</span><span>LSTM</span><span>Next.js</span><span>FastAPI</span><span>Three.js</span><span>Docker</span><span>Time-series</span>
+        <span>PyTorch</span><span>LangChain</span><span>LangGraph</span><span>RAG</span><span>pgvector</span><span>CatBoost</span><span>LSTM</span><span>Next.js</span><span>FastAPI</span><span>Three.js</span><span>Docker</span><span>Time-series</span>
+      </div>
+    </div>
+
+    <!-- ON STAGE -->
+    <section class="section" id="stage">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">On stage</p>
+          <h2>Workshops &amp; seminars</h2>
+        </div>
+
+        <div class="stage-grid">
+          <article class="reel big reveal" data-video="assets/llm101-workshop.mp4" data-title="LLM 101: Inference · GDG on Campus JMI">
+            <video src="assets/llm101-workshop.mp4" poster="assets/llm101-poster.jpg" muted loop playsinline preload="metadata"></video>
+            <div class="reel-shade"></div>
+            <div class="reel-info">
+              <span class="tag">Key speaker</span>
+              <h3>LLM 101: Inference</h3>
+              <p>GDG on Campus · Jamia Millia Islamia</p>
+            </div>
+            <button class="play" aria-label="Play with sound"><span>▶</span></button>
+          </article>
+
+          <article class="reel blend reveal" data-video="assets/drone-seminar.mp4" data-title="Drone &amp; AI workshop · quadcopter dynamics">
+            <video src="assets/drone-seminar.mp4" poster="assets/drone-seminar-poster.jpg" muted loop playsinline preload="metadata"></video>
+            <div class="reel-shade"></div>
+            <div class="reel-info">
+              <span class="tag">Trainer</span>
+              <h3>The Quadcopter in One Story</h3>
+              <p>Dynamics, modelling &amp; PID control</p>
+            </div>
+            <button class="play" aria-label="Watch video"><span>▶</span></button>
+          </article>
+
+          <figure class="still tilt reveal">
+            <img src="assets/llm101.jpg" alt="LLM 101 Inference workshop poster, GDG on Campus JMI" loading="lazy" />
+            <figcaption>Day 01 · Understand how LLMs work</figcaption>
+          </figure>
+
+          <figure class="still tilt reveal">
+            <img src="assets/drone.jpg" alt="FPV quadcopter drone built for the D.A.R.E. robotics training" loading="lazy" />
+            <figcaption>Built, flown, taught · D.A.R.E. Robotics</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section class="section tint" id="research">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">Research interests</p>
+          <h2>Where physics meets <span class="grad">intelligence</span></h2>
+        </div>
+
+        <div class="now reveal"><span class="pulse"></span><span>Currently building with <b>LangChain</b> &amp; <b>LangGraph</b></span></div>
+
+        <div class="res-grid">
+          <article class="res reveal">
+            <svg viewBox="0 0 120 60" class="res-art"><polyline points="0,45 15,38 30,42 45,25 60,30 75,14 90,20 105,8 120,12" /><polyline class="b" points="0,50 15,46 30,48 45,36 60,38 75,26 90,30 105,20 120,22" /></svg>
+            <h3>Spatiotemporal forecasting</h3>
+            <p>Air quality from satellites, reanalysis and ground sensors.</p>
+          </article>
+          <article class="res reveal">
+            <svg viewBox="0 0 120 60" class="res-art"><circle cx="20" cy="30" r="6"/><circle cx="60" cy="14" r="6"/><circle cx="60" cy="46" r="6"/><circle cx="100" cy="30" r="6"/><path d="M26 30 54 16M26 30 54 44M66 14 94 30M66 46 94 30"/></svg>
+            <h3>Agentic AI &amp; RAG</h3>
+            <p>LangChain, LangGraph, hybrid retrieval and reranking.</p>
+          </article>
+          <article class="res reveal">
+            <svg viewBox="0 0 120 60" class="res-art"><rect x="6" y="18" width="18" height="24" rx="4"/><rect x="34" y="18" width="18" height="24" rx="4"/><rect x="62" y="18" width="18" height="24" rx="4"/><rect class="b" x="90" y="18" width="24" height="24" rx="4"/></svg>
+            <h3>LLM inference</h3>
+            <p>Tokens, batching and serving at scale.</p>
+          </article>
+          <article class="res reveal">
+            <svg viewBox="0 0 120 60" class="res-art"><path d="M10 50 Q35 5 60 30 T110 12"/><circle class="b" cx="60" cy="30" r="5"/></svg>
+            <h3>Physics-informed ML</h3>
+            <p>Hybrid deep learning with physical structure built in.</p>
+          </article>
+        </div>
+
+        <div class="stats">
+          <div class="stat reveal"><b data-count="0.884" data-dec="3">0</b><span>R² on 24-h PM forecast</span></div>
+          <div class="stat reveal"><b data-count="38">0</b><span>monitoring stations</span></div>
+          <div class="stat reveal"><b data-count="100" data-suffix="+">0</b><span>engineered features</span></div>
+          <div class="stat reveal"><b data-count="72" data-suffix="h">0</b><span>forecast horizon</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOMENTS -->
+    <section class="section" id="moments">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">Moments</p>
+          <h2>Behind the work</h2>
+        </div>
+        <div class="stacks">
+          <button class="stack reveal" data-album="imd" aria-label="Open IMD research photos">
+            <span class="deck"></span>
+            <span class="stack-meta"><em>Research · IMD, New Delhi</em><b>Inside the forecasting lab</b><small>6 photos</small></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">Experience</p>
+          <h2>Where I've worked</h2>
+        </div>
+        <div class="jobs">
+          <article class="job reveal">
+            <div class="job-when">Jun – Aug 2026</div>
+            <div class="job-body">
+              <h3>India Meteorological Department</h3>
+              <p class="role">Research Intern · Applied ML &amp; Atmospheric Data Science</p>
+              <p>A 3-stage Analog Ensemble + LSTM + CatBoost engine forecasting PM2.5/PM10 up to 72 hours across NCR, fusing ERA5, INSAT-3D and Sentinel-5P data.</p>
+              <ul class="chips"><li>MAE 18.12 µg/m³</li><li>RMSE 28.45</li><li>R² 0.884</li></ul>
+            </div>
+          </article>
+          <article class="job reveal">
+            <div class="job-when">May – Jun 2026</div>
+            <div class="job-body">
+              <h3>NVBR Services</h3>
+              <p class="role">Frontend &amp; AI/ML Platform Intern · Remote</p>
+              <p>Built a Technical Knowledge Center in Next.js 15 and Tailwind, with structured taxonomy and SEO metadata.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section tint" id="projects">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">Selected projects</p>
+          <h2>Things I'm building</h2>
+        </div>
+        <div class="proj-grid">
+          <article class="proj reveal">
+            <div class="proj-art nexus" aria-hidden="true"><span></span><span></span><span></span><i>NEXUS</i></div>
+            <div class="proj-body">
+              <div class="proj-top"><h3>NEXUS AI</h3><span class="badge live">Working prototype</span></div>
+              <p>Agentic financial intelligence: LLM agents, a financial digital twin and explainable risk scoring.</p>
+              <p class="status"><span class="pulse"></span>Invoice review, CSV intake, reviewer decisions and settlement savings, on 12,000 synthetic invoices.</p>
+              <ul class="chips"><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>LLMs</li></ul>
+              <div class="proj-links"><a href="https://github.com/Syedmohdarsalan/nexus-ai" target="_blank" rel="noopener">GitHub ↗</a></div>
+            </div>
+          </article>
+          <article class="proj reveal">
+            <div class="proj-art athena" aria-hidden="true"><span></span><span></span><span></span><i>ATHENA X</i></div>
+            <div class="proj-body">
+              <div class="proj-top"><h3>Athena X</h3><span class="badge live">Live prototype</span></div>
+              <p>Operations intelligence with incident AI, predictive analytics and a 3D digital twin.</p>
+              <p class="status"><span class="pulse"></span>Running on sample enterprise data. Architecture, visuals and workflows validated.</p>
+              <ul class="chips"><li>Next.js 15</li><li>React 19</li><li>TypeScript</li><li>Three.js</li></ul>
+              <div class="proj-links"><a href="https://athena-x-portal.vercel.app/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/Syedmohdarsalan/ATHENA-X" target="_blank" rel="noopener">GitHub ↗</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="roadmap split reveal">
+          <article class="reel square" data-video="assets/nexus-walkthrough.mp4" data-title="NEXUS AI · product walkthrough">
+            <video src="assets/nexus-walkthrough.mp4" poster="assets/nexus-poster.jpg" muted loop playsinline preload="metadata"></video>
+            <div class="reel-shade"></div>
+            <div class="reel-info top"><span class="tag">Walkthrough · 50s</span></div>
+            <button class="play" aria-label="Watch walkthrough"><span>▶</span></button>
+          </article>
+          <div>
+            <div class="road-head">
+              <h3>NEXUS AI · <span class="grad">what's next</span></h3>
+              <span class="badge">In progress</span>
+            </div>
+            <ol class="road vertical">
+              <li><i>1</i><b>Rules vs anomaly model</b><span>Offline test on held-out labeled invoices</span></li>
+              <li><i>2</i><b>Honest metrics</b><span>Precision, recall &amp; false-alert examples</span></li>
+              <li><i>3</i><b>Financial assistant</b><span>Explains each case from invoice evidence</span></li>
+              <li><i>4</i><b>Providers &amp; launch</b><span>Real integrations and public deployment, later</span></li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="roadmap reveal">
+          <div class="road-head">
+            <h3>Athena X · <span class="grad">what's next</span></h3>
+            <span class="badge">In development</span>
+          </div>
+          <ol class="road">
+            <li><i>1</i><b>LLM reasoning</b><span>Natural-language queries &amp; incident summaries</span></li>
+            <li><i>2</i><b>AI agents</b><span>Root cause, monitoring &amp; decisions</span></li>
+            <li><i>3</i><b>RAG knowledge</b><span>Docs, logs &amp; reports on demand</span></li>
+            <li><i>4</i><b>Live data</b><span>Telemetry, APIs &amp; cloud</span></li>
+            <li><i>5</i><b>Autonomous ops</b><span>Human-approved remediation with audit trails</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- HONORS -->
+    <section class="section" id="honors">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">Recognition</p>
+          <h2>Honors &amp; highlights</h2>
+        </div>
+        <div class="honors">
+          <div class="honor reveal"><em>Dec 2023</em><h3>Meritorious Excellence Award</h3><p>From the Chief Justice of India, Dr. D.Y. Chandrachud</p></div>
+          <div class="honor reveal"><em>Mar 2026</em><h3>1st Prize</h3><p>D.A.R.E. Robotics Competition, JMI</p></div>
+          <div class="honor reveal"><em>Sep 2026</em><h3>Best Trainer</h3><p>D.A.R.E. Robotics &amp; AI Drones, JMI</p></div>
+          <div class="honor reveal"><em>2026</em><h3>ISRO Hackathon</h3><p>Bharatiya Antariksh Hackathon · core member</p></div>
+          <div class="honor reveal"><em>2026</em><h3>SIH selection</h3><p>Cleared Smart India Hackathon internal round</p></div>
+          <div class="honor reveal"><em>Sports</em><h3>State-level badminton</h3><p>Represented Jamia at the inter-university level (North Zone) · gold in badminton &amp; football</p></div>
+        </div>
+
+        <div class="stacks honors-stack">
+          <button class="stack reveal" data-album="award" aria-label="Open Meritorious Excellence Award photos">
+            <span class="deck"></span>
+            <span class="stack-meta"><em>Supreme Court of India · Dec 2023</em><b>Meritorious Excellence Award</b><small>2 photos</small></span>
+          </button>
+        </div>
+
+        <div class="edu reveal">
+          <div><em>B.Tech CSE (Data Science)</em><h3>Jamia Millia Islamia</h3><p>2024 – 2028 · CGPA 8.3</p></div>
+          <div><em>CBSE XII · X</em><h3>Kendriya Vidyalaya</h3><p>91.2% · 94.0%</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="wrap reveal">
+        <p class="kicker">Contact</p>
+        <h2>Let's build something <span class="grad">remarkable.</span></h2>
+        <a class="mail magnetic" href="mailto:syedmohammed5990@gmail.com">syedmohammed5990@gmail.com</a>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/syed-mohammed-arsalan-86959a310" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/Syedmohdarsalan" target="_blank" rel="noopener">GitHub ↗</a>
+          <span>New Delhi, India</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">© <span id="yr"></span> Syed Mohammed Arsalan</footer>
+
+  <!-- Video lightbox -->
+  <div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Video player" hidden>
+    <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+    <div class="lb-inner">
+      <video id="lbVideo" controls playsinline></video>
+      <p id="lbTitle"></p>
+    </div>
+  </div>
+
+
+  <!-- Cinematic photo viewer -->
+  <div class="cine" id="cine" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <div class="cine-bars" aria-hidden="true"></div>
+    <div class="cine-stage" id="cineStage"></div>
+    <div class="cine-ui">
+      <div class="cine-top"><span id="cineAlbum"></span><span id="cineCount"></span></div>
+      <p class="cine-cap" id="cineCap"></p>
+      <div class="cine-prog" id="cineProg"></div>
+    </div>
+    <button class="cine-nav prev" id="cinePrev" aria-label="Previous photo">‹</button>
+    <button class="cine-nav next" id="cineNext" aria-label="Next photo">›</button>
+    <button class="lb-close" id="cineClose" aria-label="Close">✕</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
