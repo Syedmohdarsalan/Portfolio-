@@ -257,16 +257,16 @@
         </div>
         <div class="nexus-block">
           <article class="proj wide reveal">
-            <div class="proj-art video reel" data-video="athena-explainer.mp4" data-title="Athena X · operations intelligence">
+            <div class="proj-art video reel" data-video="athena-explainer.mp4" data-title="Athena X · AI operations console">
               <video src="athena-explainer.mp4" poster="athena-explainer-poster.jpg" muted loop playsinline preload="metadata"></video>
-              <div class="reel-info top"><span class="tag">Explainer · 85s · sound on click</span></div>
+              <div class="reel-info top"><span class="tag">Explainer · 72s · sound on click</span></div>
               <button class="play" aria-label="Watch the Athena X explainer with sound"><span>▶</span></button>
             </div>
             <div class="proj-body">
-              <div class="proj-top"><h3>Athena X</h3><span class="badge live">Live prototype</span></div>
-              <p>AI-powered operations intelligence. Incidents, predictions, agent reasoning, a knowledge graph and a digital twin in one dashboard, built to help teams decide what to do next, not just see data.</p>
-              <p class="status"><span class="pulse"></span>Runs on representative sample enterprise data to validate the architecture, visuals and workflows.</p>
-              <ul class="chips"><li>Next.js 15</li><li>React 19</li><li>TypeScript</li><li>Tailwind CSS</li><li>React Flow</li><li>Recharts</li></ul>
+              <div class="proj-top"><h3>Athena X</h3><span class="badge live">Live demo</span></div>
+              <p>AI operations console. A Claude agent investigates incidents on a live digital twin, explains the root cause and proposes a policy-checked fix.</p>
+              <p class="status"><span class="pulse"></span>Public demo on simulated infrastructure. Sign in with operator@athena-x.demo · athena-demo-2026</p>
+              <ul class="chips"><li>Next.js 15</li><li>React 19</li><li>TypeScript</li><li>Claude API</li><li>Three.js</li><li>React Flow</li><li>Framer Motion</li></ul>
               <div class="proj-links"><a href="https://athena-x-portal.vercel.app/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/Syedmohdarsalan/ATHENA-X" target="_blank" rel="noopener">GitHub ↗</a></div>
             </div>
           </article>
@@ -276,11 +276,11 @@
                 <h3>Athena X · <span class="grad">how I built it</span></h3>
               </div>
               <ul class="built">
-                <li><b>Problem</b><span>Teams drown in incidents, alerts, metrics and logs, but struggle to see what is happening, why, and what to do next</span></li>
-                <li><b>Modules</b><span>Command Center, Digital Twin, Agent Intelligence, Incident Center, Predictive Intelligence, Knowledge Graph</span></li>
-                <li><b>Frontend</b><span>Next.js 15 App Router, React 19, TypeScript and Tailwind, deployed on Vercel</span></li>
-                <li><b>Visuals</b><span>React Flow for topology, agent and dependency graphs; Recharts for trends and forecasts</span></li>
-                <li><b>Concepts</b><span>Cloud architecture, AI/ML, data visualization, incident management, digital twins</span></li>
+                <li><b>AI agent</b><span>Claude supervisor runs a streaming tool-use loop over 7 tools: snapshot, dependencies, metrics, incidents, runbooks, policy check, twin dry run</span></li>
+                <li><b>Copilot</b><span>⌘J chat grounded in the twin with a visible tool trace; AI shift briefings and generated postmortems</span></li>
+                <li><b>Visuals</b><span>Three.js service globe, React Flow topology with time travel, animated blast radius, ⌘K command palette</span></li>
+                <li><b>Security</b><span>PBKDF2 passwords, signed JWT cookies, viewer/operator/admin roles, rate limits, CSP and HSTS</span></li>
+                <li><b>Simulation</b><span>Deterministic time-driven cluster model with a 6-minute incident cycle, so every demo is live</span></li>
               </ul>
             </div>
             <div>
@@ -289,11 +289,11 @@
                 <span class="badge">Next phase</span>
               </div>
               <ol class="road vertical">
-                <li><i>1</i><b>Semantic search</b><span>Ask across docs, logs &amp; incident reports</span></li>
-                <li><i>2</i><b>Notifications</b><span>Alert workflows for the right people</span></li>
-                <li><i>3</i><b>User management</b><span>Accounts, roles &amp; access</span></li>
-                <li><i>4</i><b>Live integrations</b><span>Real telemetry, APIs &amp; cloud sources</span></li>
-                <li><i>5</i><b>Deeper AI</b><span>LLM reasoning &amp; agents for root cause and decisions</span></li>
+                <li><i>1</i><b>Live telemetry</b><span>Wire in the ingestion gateway and real clusters</span></li>
+                <li><i>2</i><b>Semantic search</b><span>Vector search over runbooks &amp; past incidents</span></li>
+                <li><i>3</i><b>Notifications</b><span>Slack &amp; email alerts for incidents</span></li>
+                <li><i>4</i><b>Scale out</b><span>Shared state and rate limits in Redis</span></li>
+                <li><i>5</i><b>Approved fixes</b><span>Human-approved remediation with audit trails</span></li>
               </ol>
             </div>
           </div>
