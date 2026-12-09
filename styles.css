@@ -468,3 +468,5 @@ img, video { height: auto; }
   .proj.wide, .nexus-block .roadmap.nexus-road { grid-template-columns: 1fr; }
   .proj.wide .proj-art { height: 220px; min-height: 0; }
 }
+.proj.wide.solo { border-radius: var(--r); }
+.proj-grid:has(> .solo) { grid-template-columns: 1fr; }
