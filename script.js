@@ -106,6 +106,38 @@
       ["imd-forecast", "December 2024: hybrid AnEn+LSTM tracks observed PM2.5 and PM10 far closer than SILAM and AnEn"],
       ["imd-heatmap", "Absolute error by day and hour: SILAM vs AnEn vs hybrid AnEn+LSTM"]
     ]},
+    dfdnexus: { name: "NEXUS AI · Data flow diagrams", photos: [
+      ["dfd-nexus-L0-context", "Level 0 · Context diagram"],
+      ["dfd-nexus-L1", "Level 1 · Major processes"],
+      ["dfd-nexus-L2-1", "Level 2 · 1.0 Manage authentication & accounts"],
+      ["dfd-nexus-L2-2", "Level 2 · 2.0 Ingest invoices"],
+      ["dfd-nexus-L2-3", "Level 2 · 3.0 Assess risk & build review queue"],
+      ["dfd-nexus-L2-4", "Level 2 · 4.0 Record review decisions"],
+      ["dfd-nexus-L2-5", "Level 2 · 5.0 Simulate payment options"],
+      ["dfd-nexus-L2-6", "Level 2 · 6.0 Answer assistant questions"],
+      ["dfd-nexus-L2-7", "Level 2 · 7.0 Manage customer support"],
+      ["dfd-nexus-L2-8", "Level 2 · 8.0 Publish risk-lab evaluation"],
+      ["dfd-nexus-L3-1.3", "Level 3 · 1.3 Authenticate user (sign in)"],
+      ["dfd-nexus-L3-2.2", "Level 3 · 2.2 Parse & validate CSV (preview)"],
+      ["dfd-nexus-L3-2.3", "Level 3 · 2.3 Import validated batch"],
+      ["dfd-nexus-L3-3.2", "Level 3 · 3.2 Apply risk rules (policy 1.0)"],
+      ["dfd-nexus-L3-6.3", "Level 3 · 6.3 Run Claude agent loop"]
+    ]},
+    dfdathena: { name: "Athena X · Data flow diagrams", photos: [
+      ["dfd-athena-L0-context", "Level 0 · Context diagram"],
+      ["dfd-athena-L1", "Level 1 · Major processes"],
+      ["dfd-athena-L2-1", "Level 2 · 1.0 Authenticate & authorise"],
+      ["dfd-athena-L2-2", "Level 2 · 2.0 Simulate cluster telemetry (digital twin)"],
+      ["dfd-athena-L2-3", "Level 2 · 3.0 Visualise operations dashboards"],
+      ["dfd-athena-L2-4", "Level 2 · 4.0 Orchestrate ATHENA agent run"],
+      ["dfd-athena-L2-5", "Level 2 · 5.0 Execute agent tools"],
+      ["dfd-athena-L2-6", "Level 2 · 6.0 Stream & render agent results"],
+      ["dfd-athena-L3-1.3", "Level 3 · 1.3 Sign in"],
+      ["dfd-athena-L3-2.2", "Level 3 · 2.2 Generate per-service metrics"],
+      ["dfd-athena-L3-4.5", "Level 3 · 4.5 Run Claude tool-use loop"],
+      ["dfd-athena-L3-5.5", "Level 3 · 5.5 Executor policy check"],
+      ["dfd-athena-L3-5.6", "Level 3 · 5.6 Verifier digital-twin dry run"]
+    ]},
     award: { name: "Meritorious Excellence Award", photos: [
       ["award-cji-1", "Receiving the Meritorious Excellence Award from Dr. D.Y. Chandrachud, Chief Justice of India"],
       ["award-cji-2", "Supreme Court of India · December 2023"]
@@ -117,7 +149,7 @@
     deck.innerHTML = al.photos.slice(0, 4).map(([id, cap]) => `<img src="${src(id)}" alt="${cap.replace(/"/g, "&quot;")}" loading="lazy">`).join("");
     st.addEventListener("click", () => openCine(st.dataset.album));
   });
-  document.querySelectorAll(".job-fig").forEach(b => b.addEventListener("click", () => openCine(b.dataset.album, +b.dataset.start || 0)));
+  document.querySelectorAll(".job-fig, .dfd-fig").forEach(b => b.addEventListener("click", () => openCine(b.dataset.album, +b.dataset.start || 0)));
   const cine = $("#cine"), stage = $("#cineStage"), cap = $("#cineCap"), prog = $("#cineProg");
   let cur = null, idx = 0, timer = null, lastFocus = null;
   const DUR = 5000;
