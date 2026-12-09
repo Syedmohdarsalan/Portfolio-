@@ -215,13 +215,17 @@
         </div>
         <div class="proj-grid">
           <article class="proj reveal">
-            <div class="proj-art nexus" aria-hidden="true"><span></span><span></span><span></span><i>NEXUS</i></div>
+            <div class="proj-art video reel" data-video="nexus-explainer.mp4" data-title="NEXUS AI explained · in my own voice">
+              <video src="nexus-explainer.mp4" poster="nexus-explainer-poster.jpg" muted loop playsinline preload="metadata"></video>
+              <div class="reel-info top"><span class="tag">Explainer · 3 min · sound on click</span></div>
+              <button class="play" aria-label="Watch the NEXUS AI explainer with sound"><span>▶</span></button>
+            </div>
             <div class="proj-body">
-              <div class="proj-top"><h3>NEXUS AI</h3><span class="badge live">Working prototype</span></div>
-              <p>Agentic financial intelligence: LLM agents, a financial digital twin and explainable risk scoring.</p>
-              <p class="status"><span class="pulse"></span>Invoice review, CSV intake, reviewer decisions and settlement savings, on 12,000 synthetic invoices.</p>
-              <ul class="chips"><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>LLMs</li></ul>
-              <div class="proj-links"><a href="https://github.com/Syedmohdarsalan/nexus-ai" target="_blank" rel="noopener">GitHub ↗</a></div>
+              <div class="proj-top"><h3>NEXUS AI</h3><span class="badge live">Live</span></div>
+              <p>Invoice review and risk platform: flags risky invoices, simulates payments and answers questions with cited evidence.</p>
+              <p class="status"><span class="pulse"></span>Deployed on Vercel + Neon Postgres. 130 tests run on every push.</p>
+              <ul class="chips"><li>FastAPI</li><li>SQLAlchemy</li><li>Postgres · SQLite</li><li>scikit-learn</li><li>Claude agent</li><li>llama.cpp</li></ul>
+              <div class="proj-links"><a href="https://nexus-ai-6viu.vercel.app/review" target="_blank" rel="noopener">Live app ↗</a><a href="https://github.com/Syedmohdarsalan/nexus-ai" target="_blank" rel="noopener">GitHub ↗</a></div>
             </div>
           </article>
           <article class="proj reveal">
@@ -256,14 +260,25 @@
           </article>
           <div>
             <div class="road-head">
-              <h3>NEXUS AI · <span class="grad">what's next</span></h3>
+              <h3>NEXUS AI · <span class="grad">how I built it</span></h3>
+              <a class="badge live" href="https://nexus-ai-6viu.vercel.app/review" target="_blank" rel="noopener">Open live app ↗</a>
+            </div>
+            <ul class="built">
+              <li><b>Backend</b><span>FastAPI + SQLAlchemy/Alembic, on SQLite locally and Postgres in the cloud</span></li>
+              <li><b>Risk engine</b><span>Explainable risk flags, payment simulation and a scikit-learn risk lab</span></li>
+              <li><b>AI assistant</b><span>Claude agent with read-only tools and cited answers, plus a local llama.cpp mode</span></li>
+              <li><b>Security</b><span>scrypt passwords, CSRF checks, strict CSP, proxy-aware login throttling</span></li>
+              <li><b>Quality</b><span>130 tests and CI on every push, auto-deploys from GitHub</span></li>
+            </ul>
+            <div class="road-head next-head">
+              <h3><span class="grad">What's next</span></h3>
               <span class="badge">In progress</span>
             </div>
             <ol class="road vertical">
-              <li><i>1</i><b>Rules vs anomaly model</b><span>Offline test on held-out labeled invoices</span></li>
-              <li><i>2</i><b>Honest metrics</b><span>Precision, recall &amp; false-alert examples</span></li>
-              <li><i>3</i><b>Financial assistant</b><span>Explains each case from invoice evidence</span></li>
-              <li><i>4</i><b>Providers &amp; launch</b><span>Real integrations and public deployment, later</span></li>
+              <li><i>1</i><b>Rules vs anomaly model</b><span>Precision, recall &amp; false-alert examples</span></li>
+              <li><i>2</i><b>AI agent live</b><span>Switch on the Claude agent in production</span></li>
+              <li><i>3</i><b>PDF &amp; OCR intake</b><span>Read invoices straight from documents</span></li>
+              <li><i>4</i><b>Alerts &amp; audit</b><span>Email for high-risk invoices, audit export</span></li>
             </ol>
           </div>
         </div>

@@ -445,3 +445,14 @@ img, video { height: auto; }
 .job-fig:hover { transform: translateY(-3px); box-shadow: 0 12px 24px rgba(13,22,40,.12); }
 .job-fig:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
 .proj-art.video .play span { position: static; filter: none; animation: none; border-radius: 0; }
+
+/* NEXUS: how I built it */
+.built { list-style: none; display: grid; gap: 10px; margin: 22px 0 30px; }
+.built li { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 14px; align-items: baseline; padding: 12px 14px; border-radius: 12px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.08); }
+.built b { font-family: var(--display); font-size: .95rem; color: #fff; }
+.built b::before { content: "✓ "; color: var(--mint); }
+.built span { font-size: .86rem; color: rgba(255,255,255,.7); }
+.next-head { margin-top: 6px; }
+.road-head a.badge { text-decoration: none; }
+.proj-art.video .reel-info.top { z-index: 2; }
+@media (max-width: 560px) { .built li { grid-template-columns: 1fr; gap: 2px; } }
