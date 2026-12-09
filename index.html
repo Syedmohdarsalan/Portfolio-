@@ -213,8 +213,8 @@
           <p class="kicker">Selected projects</p>
           <h2>Things I'm building</h2>
         </div>
-        <div class="proj-grid">
-          <article class="proj reveal">
+        <div class="nexus-block">
+          <article class="proj wide reveal">
             <div class="proj-art video reel" data-video="nexus-explainer.mp4" data-title="NEXUS AI explained · in my own voice">
               <video src="nexus-explainer.mp4" poster="nexus-explainer-poster.jpg" muted loop playsinline preload="metadata"></video>
               <div class="reel-info top"><span class="tag">Explainer · 3 min · sound on click</span></div>
@@ -223,11 +223,39 @@
             <div class="proj-body">
               <div class="proj-top"><h3>NEXUS AI</h3><span class="badge live">Live</span></div>
               <p>Invoice review and risk platform: flags risky invoices, simulates payments and answers questions with cited evidence.</p>
-              <p class="status"><span class="pulse"></span>Deployed on Vercel + Neon Postgres. 130 tests run on every push.</p>
+              <p class="status"><span class="pulse"></span>Deployed on Vercel + Neon Postgres. 130+ tests run on every push.</p>
               <ul class="chips"><li>FastAPI</li><li>SQLAlchemy</li><li>Postgres · SQLite</li><li>scikit-learn</li><li>Claude agent</li><li>llama.cpp</li></ul>
               <div class="proj-links"><a href="https://nexus-ai-6viu.vercel.app/review" target="_blank" rel="noopener">Live app ↗</a><a href="https://github.com/Syedmohdarsalan/nexus-ai" target="_blank" rel="noopener">GitHub ↗</a></div>
             </div>
           </article>
+        <div class="roadmap nexus-road reveal">
+          <div>
+            <div class="road-head">
+              <h3>NEXUS AI · <span class="grad">how I built it</span></h3>
+            </div>
+            <ul class="built">
+              <li><b>Backend</b><span>FastAPI + SQLAlchemy/Alembic, on SQLite locally and Postgres in the cloud</span></li>
+              <li><b>Risk engine</b><span>Explainable risk rules, payment fee simulation and a Risk lab comparing rules with an Isolation Forest model</span></li>
+              <li><b>AI assistant</b><span>Answers with cited evidence, using a local llama.cpp model or an optional Claude agent</span></li>
+              <li><b>Security</b><span>scrypt passwords, CSRF checks, strict CSP, login throttling</span></li>
+              <li><b>Quality</b><span>130+ tests and CI on every push, auto-deploys from GitHub</span></li>
+            </ul>
+          </div>
+          <div>
+            <div class="road-head">
+              <h3><span class="grad">What's next</span></h3>
+              <span class="badge">Planned</span>
+            </div>
+            <ol class="road vertical">
+              <li><i>1</i><b>Pilot evaluation</b><span>Test on labeled, de-identified real invoices: misses &amp; false alerts</span></li>
+              <li><i>2</i><b>Payment routing</b><span>Model provider reliability &amp; settlement times</span></li>
+              <li><i>3</i><b>Assistant evaluation</b><span>Measure answer relevance &amp; evidence coverage</span></li>
+              <li><i>4</i><b>Real payments</b><span>Integrate a payment provider beyond simulation</span></li>
+            </ol>
+          </div>
+        </div>
+        </div>
+        <div class="proj-grid">
           <article class="proj reveal">
             <div class="proj-art athena" aria-hidden="true"><span></span><span></span><span></span><i>ATHENA X</i></div>
             <div class="proj-body">
@@ -251,38 +279,6 @@
             </div>
           </article>
         </div>
-        <div class="roadmap split reveal">
-          <article class="reel square" data-video="nexus-walkthrough.mp4" data-title="NEXUS AI · product walkthrough">
-            <video src="nexus-walkthrough.mp4" poster="nexus-poster.jpg" muted loop playsinline preload="metadata"></video>
-            <div class="reel-shade"></div>
-            <div class="reel-info top"><span class="tag">Walkthrough · 50s</span></div>
-            <button class="play" aria-label="Watch walkthrough"><span>▶</span></button>
-          </article>
-          <div>
-            <div class="road-head">
-              <h3>NEXUS AI · <span class="grad">how I built it</span></h3>
-              <a class="badge live" href="https://nexus-ai-6viu.vercel.app/review" target="_blank" rel="noopener">Open live app ↗</a>
-            </div>
-            <ul class="built">
-              <li><b>Backend</b><span>FastAPI + SQLAlchemy/Alembic, on SQLite locally and Postgres in the cloud</span></li>
-              <li><b>Risk engine</b><span>Explainable risk flags, payment simulation and a scikit-learn risk lab</span></li>
-              <li><b>AI assistant</b><span>Claude agent with read-only tools and cited answers, plus a local llama.cpp mode</span></li>
-              <li><b>Security</b><span>scrypt passwords, CSRF checks, strict CSP, proxy-aware login throttling</span></li>
-              <li><b>Quality</b><span>130 tests and CI on every push, auto-deploys from GitHub</span></li>
-            </ul>
-            <div class="road-head next-head">
-              <h3><span class="grad">What's next</span></h3>
-              <span class="badge">In progress</span>
-            </div>
-            <ol class="road vertical">
-              <li><i>1</i><b>Rules vs anomaly model</b><span>Precision, recall &amp; false-alert examples</span></li>
-              <li><i>2</i><b>AI agent live</b><span>Switch on the Claude agent in production</span></li>
-              <li><i>3</i><b>PDF &amp; OCR intake</b><span>Read invoices straight from documents</span></li>
-              <li><i>4</i><b>Alerts &amp; audit</b><span>Email for high-risk invoices, audit export</span></li>
-            </ol>
-          </div>
-        </div>
-
         <div class="roadmap reveal">
           <div class="road-head">
             <h3>Athena X · <span class="grad">what's next</span></h3>
@@ -310,7 +306,6 @@
           <div class="honor reveal"><em>Dec 2023</em><h3>Meritorious Excellence Award</h3><p>From the Chief Justice of India, Dr. D.Y. Chandrachud</p></div>
           <div class="honor reveal"><em>Mar 2026</em><h3>1st Prize</h3><p>D.A.R.E. Robotics Competition, JMI</p></div>
           <div class="honor reveal"><em>Sep 2026</em><h3>Best Trainer</h3><p>D.A.R.E. Robotics &amp; AI Drones, JMI</p></div>
-          <div class="honor reveal"><em>2026</em><h3>ISRO Hackathon</h3><p>Bharatiya Antariksh Hackathon · core member</p></div>
           <div class="honor reveal"><em>2026</em><h3>SIH selection</h3><p>Cleared Smart India Hackathon internal round</p></div>
           <div class="honor reveal"><em>Sports</em><h3>State-level badminton</h3><p>Represented Jamia at the inter-university level (North Zone) · gold in badminton &amp; football</p></div>
         </div>

@@ -456,3 +456,15 @@ img, video { height: auto; }
 .road-head a.badge { text-decoration: none; }
 .proj-art.video .reel-info.top { z-index: 2; }
 @media (max-width: 560px) { .built li { grid-template-columns: 1fr; gap: 2px; } }
+
+/* NEXUS: wide card with its build/next panel directly underneath */
+.nexus-block { margin-bottom: 24px; }
+.proj.wide { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); border-radius: var(--r) var(--r) 0 0; }
+.proj.wide .proj-art { height: 100%; min-height: 260px; }
+.proj.wide .proj-body { align-self: center; }
+.nexus-block .roadmap.nexus-road { margin-top: 0; border-radius: 0 0 var(--r) var(--r); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 48px); }
+.nexus-road .built { margin-bottom: 0; }
+@media (max-width: 860px) {
+  .proj.wide, .nexus-block .roadmap.nexus-road { grid-template-columns: 1fr; }
+  .proj.wide .proj-art { height: 220px; min-height: 0; }
+}
